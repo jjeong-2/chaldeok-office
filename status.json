@@ -1,57 +1,8 @@
 {
-  "mode": "working",
-  "task": "고향사랑기부제 12월 유입글 초안 작성·팩트체크 중",
+  "mode": "idle",
+  "task": "",
   "agenda": "",
-  "updated_at": "2026-12-01T12:04:22+09:00",
-  "expires_at": "2026-12-01T12:44:22+09:00",
-  "characters": {
-    "chaldeok": {
-      "room": "command",
-      "bubble": "오늘 발행 3건 최종 점검 중!",
-      "detail": "",
-      "active": true
-    },
-    "muse": {
-      "room": "meeting",
-      "bubble": "저녁 댓글 2~3건 다는 중!",
-      "detail": "",
-      "active": true
-    },
-    "bear": {
-      "room": "lounge",
-      "bubble": "마감 D-2 일정 체크 중!",
-      "detail": "",
-      "active": true
-    },
-    "cat": {
-      "room": "work",
-      "bubble": "2:1 이하 배송형 캠페인 추리는 중!",
-      "detail": "",
-      "active": true
-    },
-    "fox": {
-      "room": "work",
-      "bubble": "고향사랑기부제 20만원 공제 표 정리 중!",
-      "detail": "10만원 100% + 20만원 44% 상향 핵심 짚기",
-      "active": true
-    },
-    "chick": {
-      "room": "lounge",
-      "bubble": "이웃 새 글 3건 맞춤 댓글 중!",
-      "detail": "",
-      "active": true
-    },
-    "panda": {
-      "room": "work",
-      "bubble": "수치·출처 교차검증 중!",
-      "detail": "",
-      "active": true
-    },
-    "penguin": {
-      "room": "lounge",
-      "bubble": "저녁 댓글 알림 확인 중!",
-      "detail": "",
-      "active": true
-    }
-  }
+  "updated_at": "2026-12-01T12:28:08+09:00",
+  "expires_at": null,
+  "characters": {}
 }
