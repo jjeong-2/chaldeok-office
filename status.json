@@ -1,8 +1,57 @@
 {
-  "mode": "idle",
-  "task": "",
+  "mode": "working",
+  "task": "연말정산 교육비 세액공제 초안 작성·팩트체크 중",
   "agenda": "",
-  "updated_at": "2026-12-21T16:40:58+09:00",
-  "expires_at": null,
-  "characters": {}
+  "updated_at": "2026-12-22T12:05:37+09:00",
+  "expires_at": "2026-12-22T12:45:37+09:00",
+  "characters": {
+    "chaldeok": {
+      "room": "command",
+      "bubble": "오늘 발행 3건 최종 점검 중!",
+      "detail": "",
+      "active": true
+    },
+    "muse": {
+      "room": "meeting",
+      "bubble": "저녁 댓글 2~3건 다는 중!",
+      "detail": "",
+      "active": true
+    },
+    "bear": {
+      "room": "lounge",
+      "bubble": "마감 D-2 일정 체크 중!",
+      "detail": "",
+      "active": true
+    },
+    "cat": {
+      "room": "work",
+      "bubble": "2:1 이하 배송형 캠페인 추리는 중!",
+      "detail": "",
+      "active": true
+    },
+    "fox": {
+      "room": "work",
+      "bubble": "제목 3안 쓰는 중!",
+      "detail": "대학원 등록금·취학전 학원비·초1·2 예능학원 한도 정리",
+      "active": true
+    },
+    "chick": {
+      "room": "lounge",
+      "bubble": "이웃 새 글 3건 맞춤 댓글 중!",
+      "detail": "",
+      "active": true
+    },
+    "panda": {
+      "room": "work",
+      "bubble": "수치·출처 교차검증 중!",
+      "detail": "",
+      "active": true
+    },
+    "penguin": {
+      "room": "lounge",
+      "bubble": "저녁 댓글 알림 확인 중!",
+      "detail": "",
+      "active": true
+    }
+  }
 }
